@@ -39,4 +39,3 @@ Deskfolio is built using Next.js with the App Router, React, TypeScript, and Tai
 *   **Theme State:** Managed by `next-themes` via the `ThemeProvider`.
 
 This architecture prioritizes component isolation and uses hooks for reusable logic, adhering to modern React practices.
-```
