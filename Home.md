@@ -4,13 +4,13 @@ Welcome to the documentation for the Deskfolio application. This documentation a
 
 ## Table of Contents
 
-*   [Architecture](./architecture.md): High-level overview of the application structure.
-*   [Components](./components.md): Detailed explanation of the main UI components and how to modify their content.
-*   [State Management](./state-management.md): How application state (windows, icons) is managed.
-*   [Styling](./styling.md): Approach to styling using Tailwind CSS and ShadCN.
-*   [Installation](./installation.md): How to install project dependencies.
-*   [Development](./development.md): How to run the application locally for development.
-*   [Building & Deployment](./deployment.md): How to build the application for production and deployment notes.
+*   [Architecture](./architecture): High-level overview of the application structure.
+*   [Components](./components): Detailed explanation of the main UI components and how to modify their content.
+*   [State Management](./state-management): How application state (windows, icons) is managed.
+*   [Styling](./styling): Approach to styling using Tailwind CSS and ShadCN.
+*   [Installation](./installation): How to install project dependencies.
+*   [Development](./development): How to run the application locally for development.
+*   [Building & Deployment](./deployment): How to build the application for production and deployment notes.
 
 ## Project Structure
 
@@ -46,4 +46,3 @@ Welcome to the documentation for the Deskfolio application. This documentation a
 ```
 
 This structure follows standard Next.js conventions with clear separation for components, hooks, and utility functions.
-```
